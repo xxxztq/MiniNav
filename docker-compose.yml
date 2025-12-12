@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  navinocode:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+    volumes:
+      # 持久化 SQLite 数据库
+      - navinocode-data:/app/data
+    environment:
+      - NODE_ENV=production
+      - DB_PATH=/app/data/navinocode.db
+    restart: unless-stopped
+
+volumes:
+  navinocode-data:
+    driver: local

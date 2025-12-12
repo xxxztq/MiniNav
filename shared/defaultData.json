@@ -1,0 +1,105 @@
+{
+  "categories": [
+    {
+      "id": "default",
+      "name": "常用",
+      "type": "category",
+      "icon": "star",
+      "order": 0
+    },
+    {
+      "id": "dept-tech",
+      "name": "技术部",
+      "type": "department",
+      "icon": "code",
+      "order": 1
+    },
+    {
+      "id": "dept-hr",
+      "name": "人力资源",
+      "type": "department",
+      "icon": "users",
+      "order": 2
+    },
+    {
+      "id": "dept-finance",
+      "name": "财务部",
+      "type": "department",
+      "icon": "dollar",
+      "order": 3
+    },
+    {
+      "id": "tools",
+      "name": "办公工具",
+      "type": "category",
+      "icon": "folder",
+      "order": 4
+    }
+  ],
+  "apps": [
+    {
+      "id": 1,
+      "name": "企业邮箱",
+      "url": "https://mail.example.com",
+      "icon": "",
+      "categoryId": "default",
+      "order": 0
+    },
+    {
+      "id": 2,
+      "name": "OA 系统",
+      "url": "https://oa.example.com",
+      "icon": "",
+      "categoryId": "dept-tech",
+      "order": 0
+    },
+    {
+      "id": 3,
+      "name": "项目管理",
+      "url": "https://pm.example.com",
+      "icon": "",
+      "categoryId": "dept-tech",
+      "order": 1
+    },
+    {
+      "id": 4,
+      "name": "知识库",
+      "url": "https://wiki.example.com",
+      "icon": "",
+      "categoryId": "dept-tech",
+      "order": 2
+    },
+    {
+      "id": 5,
+      "name": "腾讯文档",
+      "url": "https://docs.qq.com",
+      "icon": "",
+      "categoryId": "tools",
+      "order": 0
+    },
+    {
+      "id": 6,
+      "name": "语雀",
+      "url": "https://yuque.com",
+      "icon": "",
+      "categoryId": "tools",
+      "order": 1
+    },
+    {
+      "id": 7,
+      "name": "飞书",
+      "url": "https://feishu.cn",
+      "icon": "",
+      "categoryId": "tools",
+      "order": 2
+    },
+    {
+      "id": 8,
+      "name": "钉钉",
+      "url": "https://dingtalk.com",
+      "icon": "",
+      "categoryId": "tools",
+      "order": 3
+    }
+  ]
+}
